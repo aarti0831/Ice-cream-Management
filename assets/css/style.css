@@ -1,0 +1,164 @@
+body {
+    background-color: #fff0f5;
+    font-family: Arial, sans-serif;
+}
+
+.ice-heading {
+    background-color: #e88eae;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+}
+
+form h4 {
+    color: #d65385;
+}
+
+label {
+    font-weight: bold;
+    color: #555;
+}
+
+.form-control {
+    border-radius: 7px;
+}
+
+.btn-add {
+    background-color: #e879a0;
+    color: white;
+}
+
+.btn-add:hover {
+    background-color: #d65385;
+    color: white;
+}
+
+.btn-update {
+    background-color: #9575cd;
+    color: white;
+}
+
+.btn-update:hover {
+    background-color: #7954b3;
+    color: white;
+}
+
+.list-heading {
+    color: #d65385;
+}
+
+.search-area {
+    margin-bottom: 15px;
+}
+
+/* Ice Cream Cards */
+
+
+
+.ice-card {
+    width: 100%;
+    min-height: 390px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+}
+
+.ice-card img {
+    width: 100% !important;
+    height: 185px !important;
+    object-fit: cover;
+    display: block;
+}
+
+.ice-content {
+    padding: 15px !important;
+}
+
+.ice-content h5 {
+    color: #d65385;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.ice-content p {
+    margin-bottom: 8px;
+}
+
+.ice-price {
+    color: #d65385;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+
+.edit-btn {
+    background-color: #8e75c8;
+    color: white;
+}
+
+.edit-btn:hover {
+    color: white;
+    background-color: #7256ad;
+}
+
+.remove-btn {
+    background-color: #e85d75;
+    color: white;
+}
+
+.remove-btn:hover {
+    color: white;
+    background-color: #ce405a;
+}
+
+.empty-message {
+    text-align: center;
+    color: #d65385;
+    padding: 30px;
+}
+
+@media (max-width: 767px) {
+
+    .col-md-7 {
+        margin-top: 30px;
+    }
+
+}
+
+
+/* Ice Cream Cards */
+
+#icecreamContainer > div {
+    flex: 0 0 50%;
+    max-width: 50%;
+}
+
+#icecreamContainer .ice-card {
+    width: 100%;
+    min-height: 420px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#icecreamContainer .ice-card img {
+    width: 100% !important;
+    height: 190px !important;
+    object-fit: cover;
+    display: block;
+}
+
+#icecreamContainer .ice-content {
+    padding: 15px !important;
+}

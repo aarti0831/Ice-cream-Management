@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <title>Ice Cream CRUD</title>
+</head>
+
+<body>
+
+    <div class="container mt-5">
+
+        <h2 class="text-center mb-4 ice-heading">
+            <i class="fas fa-ice-cream"></i>
+            Sweet Scoop - Ice Cream Management
+            <i class="fas fa-cookie-bite"></i>
+        </h2>
+
+        <div class="row">
+
+            <!-- Ice Cream Form -->
+
+            <div class="col-md-5">
+
+                <form id="icecreamForm">
+
+                    <h4 class="text-center mb-4">
+                        <i class="fas fa-plus-circle"></i>
+                        Ice Cream Details
+                    </h4>
+
+                    <div class="form-group">
+
+                        <label>Ice Cream Name</label>
+
+                        <input type="text" id="iceName" class="form-control" placeholder="Enter Ice Cream Name"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Category</label>
+
+                        <select id="category" class="form-control" required>
+
+                            <option value="">Select Category</option>
+                            <option value="Classic">Classic</option>
+                            <option value="Premium">Premium</option>
+                            <option value="Fruit">Fruit</option>
+                            <option value="Chocolate">Chocolate</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Flavour</label>
+
+                        <input type="text" id="flavour" class="form-control" placeholder="Enter Flavour"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Price (₹)</label>
+
+                        <input type="number" id="price" class="form-control" placeholder="Enter Price"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Quantity</label>
+
+                        <input type="number" id="quantity" class="form-control" placeholder="Enter Quantity" required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Ice Cream Image URL</label>
+
+                        <input type="url" id="iceImage" class="form-control" placeholder="Paste Image URL" required>
+
+                    </div>
+
+                    <button type="submit" id="addIceBtn" class="btn btn-add btn-block">
+
+                        <i class="fas fa-plus-circle"></i>
+                        Add Ice Cream
+
+                    </button>
+
+                    <button type="button" id="updateIceBtn" class="btn btn-update btn-block d-none">
+
+                        <i class="fas fa-edit"></i>
+                        Update Ice Cream
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- Ice Cream List -->
+
+            <div class="col-md-7">
+
+                <h4 class="text-center mb-4 list-heading">
+                    <i class="fas fa-list"></i>
+                    Ice Cream Collection
+                </h4>
+
+                <div class="form-group">
+
+                    <input type="text" id="searchControl" class="form-control" placeholder="Search Ice Cream">
+
+                </div>
+
+                <div class="form-group">
+
+                    <select id="filterControl" class="form-control">
+
+                        <option value="All">All Categories</option>
+                        <option value="Classic">Classic</option>
+                        <option value="Premium">Premium</option>
+                        <option value="Fruit">Fruit</option>
+                        <option value="Chocolate">Chocolate</option>
+
+                    </select>
+
+                </div>
+
+                <div class="row" id="icecreamContainer"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="./assets/js/app.js"></script>
+
+</body>
+
+</html>
